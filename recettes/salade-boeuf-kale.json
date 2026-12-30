@@ -1,0 +1,28 @@
+{
+ "n": "Salade de bœuf, chou kale et haricots blancs",
+ "c": "plat",
+ "t": 20,
+ "g": [
+  "viande",
+  "rapide",
+  "sport",
+  "allaite"
+ ],
+ "i": [
+  "300 g steaks de bœuf",
+  "200 g chou kale",
+  "400 g haricots blancs en boîte",
+  "1 avocats",
+  "30 g parmesan",
+  "1 citrons"
+ ],
+ "s": [
+  "Masser le kale émincé 1 min avec huile d’olive, citron et sel : il devient tendre.",
+  "Rincer les haricots, saisir le bœuf 2 à 3 min de chaque côté, laisser reposer puis trancher.",
+  "Mélanger avec l’avocat et le parmesan."
+ ],
+ "mm": "Fer du bœuf et citron pour mieux absorber celui des légumes. Demander le bœuf tout tranché pour une main.",
+ "sp": "Ajouter du pain ou 80 g de riz.",
+ "fav": false,
+ "note": ""
+}

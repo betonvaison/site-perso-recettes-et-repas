@@ -1,0 +1,27 @@
+{
+ "n": "Eau d’orange et citron",
+ "c": "boisson",
+ "t": 5,
+ "g": [
+  "végé",
+  "rapide",
+  "batch",
+  "boisson",
+  "allaite"
+ ],
+ "i": [
+  "2 oranges",
+  "1 citrons",
+  "60 cl eau",
+  "1 cs miel"
+ ],
+ "s": [
+  "Presser les fruits, délayer le miel dans le jus.",
+  "Compléter avec l’eau et une petite pincée de sel.",
+  "Garder en bouteille au frigo, à boire dans la journée."
+ ],
+ "mm": "Une gourde pleine à chaque endroit où tu allaites.",
+ "sp": "Dans la gourde pour courir.",
+ "fav": false,
+ "note": ""
+}

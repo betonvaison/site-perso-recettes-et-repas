@@ -1,0 +1,28 @@
+{
+ "n": "Rose coco et fraise",
+ "c": "boisson",
+ "t": 5,
+ "g": [
+  "végé",
+  "rapide",
+  "main",
+  "boisson",
+  "allaite"
+ ],
+ "i": [
+  "150 g fraises surgelées",
+  "40 cl eau de coco",
+  "10 cl lait de coco"
+ ],
+ "s": [
+  "Mixer les fraises avec l’eau de coco.",
+  "Verser dans deux grands verres, ajouter le lait de coco et des glaçons."
+ ],
+ "mm": "Une façon agréable de boire plus, sans sucre ajouté.",
+ "sp": "Après une séance par temps chaud.",
+ "fav": false,
+ "note": "",
+ "e": [
+  "blender"
+ ]
+}

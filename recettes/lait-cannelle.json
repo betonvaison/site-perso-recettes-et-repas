@@ -1,0 +1,25 @@
+{
+ "n": "Lait chaud cannelle et miel",
+ "c": "boisson",
+ "t": 5,
+ "g": [
+  "végé",
+  "rapide",
+  "main",
+  "boisson",
+  "allaite"
+ ],
+ "i": [
+  "50 cl lait",
+  "1 cs miel",
+  "1 cc cannelle"
+ ],
+ "s": [
+  "Chauffer le lait avec la cannelle sans le faire bouillir.",
+  "Ajouter le miel, servir dans deux tasses."
+ ],
+ "mm": "Sans caféine, pour le soir. Attends qu’il soit tiède si bébé est dans tes bras.",
+ "sp": "Avec une bouchée avoine avant de dormir.",
+ "fav": false,
+ "note": ""
+}

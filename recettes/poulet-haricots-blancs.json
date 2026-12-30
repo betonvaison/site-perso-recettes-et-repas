@@ -1,0 +1,28 @@
+{
+ "n": "Poulet, épinards et haricots blancs crémeux",
+ "c": "plat",
+ "t": 25,
+ "g": [
+  "viande",
+  "batch",
+  "sport",
+  "allaite"
+ ],
+ "i": [
+  "300 g filets de poulet",
+  "400 g haricots blancs en boîte",
+  "300 g épinards",
+  "10 cl crème",
+  "1 oignon",
+  "1 gousses ail"
+ ],
+ "s": [
+  "Dorer le poulet en morceaux avec l’oignon et l’ail, 8 min.",
+  "Ajouter haricots rincés, crème et un fond d’eau, 8 min.",
+  "Ajouter les épinards 2 min. Le poulet doit être cuit à cœur."
+ ],
+ "mm": "Tout dans une poêle, et ça se mange dans un bol.",
+ "sp": "Servir avec 100 g de riz.",
+ "fav": false,
+ "note": ""
+}

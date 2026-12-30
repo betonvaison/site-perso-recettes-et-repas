@@ -1,0 +1,30 @@
+{
+ "n": "Smoothie banane, avoine et cacahuète",
+ "c": "encas",
+ "t": 5,
+ "g": [
+  "végé",
+  "rapide",
+  "main",
+  "boisson",
+  "allaite"
+ ],
+ "i": [
+  "2 bananes",
+  "40 g flocons d’avoine",
+  "2 cs beurre de cacahuète",
+  "40 cl lait",
+  "1 cc cannelle"
+ ],
+ "s": [
+  "Tout mixer une minute.",
+  "Allonger d’eau s’il est trop épais, boire frais."
+ ],
+ "mm": "Un vrai goûter qui se boit d’une main.",
+ "sp": "Dans la demi-heure après la séance.",
+ "fav": false,
+ "note": "",
+ "e": [
+  "blender"
+ ]
+}
