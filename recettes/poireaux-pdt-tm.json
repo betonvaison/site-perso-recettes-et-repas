@@ -1,0 +1,29 @@
+{
+ "n": "Soupe poireaux et pommes de terre",
+ "c": "plat",
+ "t": 35,
+ "g": [
+  "végé",
+  "batch"
+ ],
+ "i": [
+  "3 poireaux",
+  "3 pommes de terre",
+  "10 cl crème",
+  "50 g fromage râpé",
+  "4 tranches pain de campagne"
+ ],
+ "s": [
+  "Mettre poireaux et pommes de terre en morceaux avec 60 cl d’eau dans le bol.",
+  "Cuire 25 min / 100 °C / vitesse 1.",
+  "Ajouter la crème, mixer 1 min en montant doucement de 5 à 9, gobelet en place.",
+  "Servir avec le pain et le fromage."
+ ],
+ "mm": "Le bol cuit seul, sans surveillance.",
+ "sp": "Ajouter deux œufs durs.",
+ "fav": false,
+ "note": "",
+ "e": [
+  "thermomix"
+ ]
+}

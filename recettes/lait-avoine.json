@@ -1,0 +1,25 @@
+{
+ "n": "Lait d’avoine et porridge express",
+ "c": "petit-déj",
+ "t": 25,
+ "g": [
+  "végé",
+  "batch"
+ ],
+ "i": [
+  "100 g flocons d’avoine",
+  "2 bananes"
+ ],
+ "s": [
+  "Mettre les flocons et 1,3 l d’eau dans la cuve, lancer le programme.",
+  "Filtrer, verser en bouteille, garder 3 jours au frigo.",
+  "Servir un grand verre avec une banane."
+ ],
+ "mm": "Pour vous deux seulement, pas pour bébé.",
+ "sp": "Mixer avec la banane avant de partir courir.",
+ "fav": false,
+ "note": "",
+ "e": [
+  "lait-vegetal"
+ ]
+}

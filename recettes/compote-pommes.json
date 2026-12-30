@@ -18,5 +18,14 @@
  "mm": "Avec un yaourt et des noix, c’est un vrai encas.",
  "sp": "À emporter en gourde.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Mettre les fruits en morceaux, la cannelle et 5 cl d’eau dans le bol.",
+    "Cuire 15 min / 100 °C / vitesse 1.",
+    "Mixer 10 s / vitesse 5, plus longtemps pour une texture lisse."
+   ]
+  }
+ }
 }

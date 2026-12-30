@@ -1,0 +1,26 @@
+{
+ "n": "Boisson chaude noisette et cacao",
+ "c": "encas",
+ "t": 25,
+ "g": [
+  "végé",
+  "main"
+ ],
+ "i": [
+  "100 g noisettes",
+  "20 g cacao",
+  "4 dattes"
+ ],
+ "s": [
+  "Mettre noisettes, dattes et 1 l d’eau dans la cuve, lancer un programme chaud.",
+  "Ajouter le cacao, mélanger.",
+  "Garder le reste 3 jours au frigo."
+ ],
+ "mm": "Réconfortant ; le cacao contient un peu de caféine. Pas pour bébé.",
+ "sp": "Bien après une sortie dans le froid.",
+ "fav": false,
+ "note": "",
+ "e": [
+  "lait-vegetal"
+ ]
+}

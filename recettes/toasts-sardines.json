@@ -23,5 +23,14 @@
  "mm": "Le dîner des soirs sans énergie.",
  "sp": "Quatre tartines au lieu de deux.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "grille-pain": {
+   "s": [
+    "Griller le pain au grille-pain.",
+    "Tartiner de fromage frais, ajouter les sardines écrasées au citron.",
+    "Servir avec la salade."
+   ]
+  }
+ }
 }

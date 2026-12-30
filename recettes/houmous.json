@@ -21,5 +21,14 @@
  "mm": "Trois jours au frigo, à piocher.",
  "sp": "Aussi très bon dans un wrap.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Mettre pois chiches égouttés, tahini, jus de citron et 5 cl d’eau dans le bol.",
+    "Mixer 30 s / vitesse 7, racler, recommencer.",
+    "Servir avec les carottes."
+   ]
+  }
+ }
 }

@@ -1,0 +1,25 @@
+{
+ "n": "Lait d’amande maison",
+ "c": "petit-déj",
+ "t": 25,
+ "g": [
+  "végé",
+  "batch"
+ ],
+ "i": [
+  "100 g amandes"
+ ],
+ "s": [
+  "Verser 1,3 l d’eau jusqu’au repère, mettre les amandes dans la cuve.",
+  "Lancer le programme lait végétal.",
+  "Filtrer si besoin, verser en bouteille propre.",
+  "Garder 3 jours au frigo et secouer avant de servir."
+ ],
+ "mm": "Pour toi seulement : jamais à la place du lait maternel ou infantile pour bébé.",
+ "sp": "Garder la pulpe pour les biscuits.",
+ "fav": false,
+ "note": "",
+ "e": [
+  "lait-vegetal"
+ ]
+}

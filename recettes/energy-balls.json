@@ -22,5 +22,14 @@
  "mm": "À poser près du fauteuil d’allaitement.",
  "sp": "Deux boules avant la séance.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Mixer les dattes 10 s / vitesse 7.",
+    "Ajouter purée d’amande, avoine et cacao, 20 s / vitesse 4.",
+    "Rouler 14 boules, garder une semaine au frigo."
+   ]
+  }
+ }
 }

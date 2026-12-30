@@ -20,5 +20,15 @@
  "mm": "Les pointes au dernier moment, le reste se fait assis.",
  "sp": "Ajouter un œuf poché ou du poulet.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Hacher l’oignon 5 s / vitesse 5, racler, ajouter la moitié du beurre, 3 min / 100 °C / vitesse 1.",
+    "Ajouter riz et tiges d’asperges, 2 min / 100 °C / sens inverse / vitesse 1.",
+    "Ajouter 60 cl de bouillon chaud, 12 min / 100 °C / sens inverse / vitesse 1.",
+    "Ajouter les pointes, encore 5 min, puis beurre et parmesan. Reposer 2 min."
+   ]
+  }
+ }
 }

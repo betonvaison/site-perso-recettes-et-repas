@@ -24,5 +24,15 @@
  "mm": "Se congèle en portions ; épices à doser à ton goût.",
  "sp": "Riz et lentilles : duo complet en protéines.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Hacher l’oignon 5 s / vitesse 5, racler.",
+    "Ajouter un filet d’huile et le curry, 3 min / 100 °C / vitesse 1.",
+    "Ajouter lentilles, tomates, coco et 30 cl d’eau, 20 min / 100 °C / sens inverse / vitesse mijotage.",
+    "Servir avec le riz cuit à part."
+   ]
+  }
+ }
 }

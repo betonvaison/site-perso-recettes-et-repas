@@ -20,5 +20,14 @@
  "mm": "Un vrai petit-déj salé pour changer.",
  "sp": "Trois œufs les jours de muscu.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "grille-pain": {
+   "s": [
+    "Cuire les œufs 3 à 4 min.",
+    "Pendant ce temps, passer le pain au grille-pain.",
+    "Beurrer, servir avec le kiwi."
+   ]
+  }
+ }
 }

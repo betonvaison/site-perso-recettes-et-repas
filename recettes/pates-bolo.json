@@ -22,5 +22,15 @@
  "mm": "Faire triple sauce et congeler.",
  "sp": "Idéal la veille d’une grosse sortie.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Hacher oignon et carottes 6 s / vitesse 5, racler, 5 min / 100 °C / vitesse 1 avec un filet d’huile.",
+    "Ajouter la viande émiettée, 6 min / 100 °C / sens inverse / vitesse 1.",
+    "Ajouter les tomates, 20 min / 100 °C / sens inverse / vitesse 1 : la viande doit être bien cuite.",
+    "Servir sur les pâtes."
+   ]
+  }
+ }
 }

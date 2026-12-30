@@ -23,5 +23,15 @@
  "mm": "Se tranche et se congèle.",
  "sp": "Une tranche après l’effort.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Mixer les bananes 10 s / vitesse 5.",
+    "Ajouter œufs, beurre fondu et sucre, 20 s / vitesse 4.",
+    "Ajouter farine et levure, 20 s / vitesse 4.",
+    "45 min au four à 175 °C."
+   ]
+  }
+ }
 }

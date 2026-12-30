@@ -21,5 +21,15 @@
  "mm": "À boire au mug, d’une main.",
  "sp": "Ajouter 2 œufs mollets.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Mettre courge, pomme de terre et oignon en morceaux dans le bol avec 50 cl d’eau.",
+    "Cuire 25 min / 100 °C / vitesse 1.",
+    "Mixer 1 min en montant doucement de 5 à 9, gobelet en place.",
+    "Servir avec les tartines de chèvre passées au four."
+   ]
+  }
+ }
 }

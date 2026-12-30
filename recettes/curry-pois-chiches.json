@@ -23,5 +23,14 @@
  "mm": "Que du placard et du congélateur.",
  "sp": "Un yaourt grec à côté.",
  "fav": false,
- "note": ""
+ "note": "",
+ "v": {
+  "thermomix": {
+   "s": [
+    "Hacher l’oignon 5 s / vitesse 5, racler, 3 min / 100 °C / vitesse 1 avec huile et curry.",
+    "Ajouter épinards, pois chiches et coco, 15 min / 100 °C / sens inverse / vitesse mijotage.",
+    "Servir avec le riz."
+   ]
+  }
+ }
 }
