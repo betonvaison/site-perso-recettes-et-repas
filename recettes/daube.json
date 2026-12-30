@@ -1,0 +1,27 @@
+{
+ "n": "Daube express aux carottes",
+ "c": "plat",
+ "t": 30,
+ "g": [
+  "viande",
+  "batch",
+  "sport"
+ ],
+ "i": [
+  "400 g bœuf haché",
+  "4 carottes",
+  "1 oignon",
+  "400 g tomates pelées",
+  "1 gousses ail",
+  "160 g polenta"
+ ],
+ "s": [
+  "Saisir l’oignon et la viande à feu vif.",
+  "Ajouter carottes en fines rondelles, tomates, ail et thym, 20 min à couvert.",
+  "Cuire la polenta selon le paquet et servir dessous."
+ ],
+ "mm": "Le bœuf apporte du fer ; doubler et congeler.",
+ "sp": "Prendre une grosse louche de polenta après la séance.",
+ "fav": false,
+ "note": ""
+}

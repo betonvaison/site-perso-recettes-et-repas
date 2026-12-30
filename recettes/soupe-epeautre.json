@@ -1,0 +1,26 @@
+{
+ "n": "Soupe de petit épeautre aux légumes d’hiver",
+ "c": "plat",
+ "t": 45,
+ "g": [
+  "végé",
+  "batch"
+ ],
+ "i": [
+  "150 g petit épeautre",
+  "2 carottes",
+  "1 poireaux",
+  "2 navets",
+  "400 g pois chiches en boîte",
+  "40 g parmesan"
+ ],
+ "s": [
+  "Couper les légumes en petits dés et les faire suer 5 min.",
+  "Ajouter l’épeautre et 1,2 l d’eau, 35 min.",
+  "Ajouter les pois chiches, réchauffer, servir avec le parmesan."
+ ],
+ "mm": "Une cocotte tient deux repas.",
+ "sp": "Doubler les pois chiches.",
+ "fav": false,
+ "note": ""
+}

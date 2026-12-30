@@ -1,0 +1,24 @@
+{
+ "n": "Risotto aux asperges",
+ "c": "plat",
+ "t": 30,
+ "g": [
+  "végé"
+ ],
+ "i": [
+  "400 g asperges",
+  "180 g riz à risotto",
+  "1 oignon",
+  "40 g parmesan",
+  "20 g beurre"
+ ],
+ "s": [
+  "Couper les asperges, réserver les pointes.",
+  "Nacrer riz, oignon et tiges, ajouter 60 cl de bouillon chaud louche par louche.",
+  "Ajouter les pointes 5 min avant la fin, puis beurre et parmesan."
+ ],
+ "mm": "Les pointes au dernier moment, le reste se fait assis.",
+ "sp": "Ajouter un œuf poché ou du poulet.",
+ "fav": false,
+ "note": ""
+}

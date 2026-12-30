@@ -1,0 +1,26 @@
+{
+ "n": "Tomates farcies et riz au four",
+ "c": "plat",
+ "t": 60,
+ "g": [
+  "viande",
+  "batch",
+  "sport"
+ ],
+ "i": [
+  "6 tomates",
+  "350 g bœuf haché",
+  "160 g riz",
+  "1 oignon",
+  "1 gousses ail"
+ ],
+ "s": [
+  "Évider les tomates, garder la chair.",
+  "Mélanger viande, oignon, ail et herbes, farcir.",
+  "Verser le riz et la chair dans le plat avec 30 cl d’eau, poser les tomates, 45 min à 190 °C."
+ ],
+ "mm": "Un plat, zéro surveillance.",
+ "sp": "Trois tomates et le fond de riz.",
+ "fav": false,
+ "note": ""
+}

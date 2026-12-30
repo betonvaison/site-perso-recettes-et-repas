@@ -1,0 +1,26 @@
+{
+ "n": "Brochettes de poulet, courgettes et semoule",
+ "c": "plat",
+ "t": 25,
+ "g": [
+  "viande",
+  "sport"
+ ],
+ "i": [
+  "300 g filets de poulet",
+  "2 courgettes",
+  "160 g semoule",
+  "1 yaourts nature",
+  "1 citrons"
+ ],
+ "s": [
+  "Mariner le poulet en cubes dans yaourt et citron.",
+  "Piquer avec les courgettes.",
+  "Griller 12 min, le poulet doit être cuit à cœur ",
+  " servir avec la semoule."
+ ],
+ "mm": "La marinade se fait la veille.",
+ "sp": "Le repas type d’après séance.",
+ "fav": false,
+ "note": ""
+}

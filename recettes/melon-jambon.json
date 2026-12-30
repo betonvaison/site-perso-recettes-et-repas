@@ -1,0 +1,21 @@
+{
+ "n": "Melon et jambon cru",
+ "c": "encas",
+ "t": 5,
+ "g": [
+  "viande",
+  "rapide"
+ ],
+ "i": [
+  "1 melons",
+  "4 tranches jambon cru"
+ ],
+ "s": [
+  "Trancher le melon.",
+  "Enrouler le jambon."
+ ],
+ "mm": "Frais et hydratant.",
+ "sp": "Avec du pain, c’est un petit repas.",
+ "fav": false,
+ "note": ""
+}

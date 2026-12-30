@@ -1,0 +1,27 @@
+{
+ "n": "Salade niçoise",
+ "c": "plat",
+ "t": 20,
+ "g": [
+  "poisson",
+  "rapide",
+  "sport"
+ ],
+ "i": [
+  "200 g haricots verts",
+  "3 tomates",
+  "3 œufs",
+  "150 g sardines en boîte",
+  "60 g olives noires de Nyons",
+  "300 g pommes de terre"
+ ],
+ "s": [
+  "Cuire pommes de terre 18 min, haricots 8 min et œufs 9 min.",
+  "Couper les tomates, tout assembler.",
+  "Huile d’olive, vinaigre, sardines par-dessus."
+ ],
+ "mm": "Les sardines remplacent le thon : riches en oméga-3.",
+ "sp": "Pain et pommes de terre à volonté.",
+ "fav": false,
+ "note": ""
+}

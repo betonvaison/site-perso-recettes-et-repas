@@ -1,0 +1,26 @@
+{
+ "n": "Lentilles, saucisse et carottes",
+ "c": "plat",
+ "t": 35,
+ "g": [
+  "viande",
+  "batch",
+  "sport"
+ ],
+ "i": [
+  "180 g lentilles vertes",
+  "2 saucisses",
+  "3 carottes",
+  "1 oignon",
+  "1 cc moutarde"
+ ],
+ "s": [
+  "Dorer les saucisses puis l’oignon et les carottes.",
+  "Ajouter les lentilles et 3 fois leur volume d’eau, 25 min.",
+  "Saler en fin de cuisson, ajouter la moutarde."
+ ],
+ "mm": "Encore meilleur le lendemain.",
+ "sp": "Lentilles et saucisse : bien garni en protéines, ajouter du pain.",
+ "fav": false,
+ "note": ""
+}

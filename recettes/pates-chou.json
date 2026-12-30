@@ -1,0 +1,25 @@
+{
+ "n": "Orecchiette au brocoli et anchois",
+ "c": "plat",
+ "t": 20,
+ "g": [
+  "poisson",
+  "rapide"
+ ],
+ "i": [
+  "200 g orecchiette",
+  "1 brocolis",
+  "6 anchois",
+  "1 gousses ail",
+  "40 g parmesan"
+ ],
+ "s": [
+  "Cuire les pâtes, ajouter le brocoli en petits bouquets les 5 dernières minutes.",
+  "Faire fondre ail et anchois dans l’huile d’olive.",
+  "Mélanger avec un peu d’eau de cuisson et le parmesan."
+ ],
+ "mm": "Prêt en une casserole et une poêle.",
+ "sp": "Ajouter une boîte de sardines.",
+ "fav": false,
+ "note": ""
+}

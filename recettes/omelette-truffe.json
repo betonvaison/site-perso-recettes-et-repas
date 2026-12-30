@@ -1,0 +1,25 @@
+{
+ "n": "Brouillade aux herbes et salade",
+ "c": "plat",
+ "t": 10,
+ "g": [
+  "végé",
+  "rapide"
+ ],
+ "i": [
+  "6 œufs",
+  "20 g beurre",
+  "1 salade verte",
+  "4 tranches pain de campagne",
+  "0,5 bouquet ciboulette"
+ ],
+ "s": [
+  "Battre les œufs, les cuire à feu très doux avec le beurre en remuant.",
+  "Retirer encore crémeux, ajouter la ciboulette.",
+  "Servir avec pain grillé et salade."
+ ],
+ "mm": "L’hiver, un peu de truffe râpée du coin et c’est la fête.",
+ "sp": "Ajouter deux tranches de pain.",
+ "fav": false,
+ "note": ""
+}

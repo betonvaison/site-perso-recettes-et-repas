@@ -1,0 +1,25 @@
+{
+ "n": "Omelette aux asperges et pommes de terre",
+ "c": "plat",
+ "t": 25,
+ "g": [
+  "végé",
+  "sport",
+  "main"
+ ],
+ "i": [
+  "300 g asperges",
+  "5 œufs",
+  "3 pommes de terre",
+  "50 g fromage râpé"
+ ],
+ "s": [
+  "Cuire les pommes de terre en dés 12 min à la poêle.",
+  "Ajouter les asperges en tronçons 5 min.",
+  "Verser les œufs battus et le fromage, cuire à couvert."
+ ],
+ "mm": "Se découpe en parts à grignoter froides.",
+ "sp": "Une demi-omelette avec du pain.",
+ "fav": false,
+ "note": ""
+}

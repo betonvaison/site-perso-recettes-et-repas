@@ -1,0 +1,25 @@
+{
+ "n": "Saumon, fondue de poireaux et riz",
+ "c": "plat",
+ "t": 25,
+ "g": [
+  "poisson",
+  "sport"
+ ],
+ "i": [
+  "2 pavés de saumon",
+  "3 poireaux",
+  "10 cl crème",
+  "160 g riz",
+  "1 citrons"
+ ],
+ "s": [
+  "Faire fondre les poireaux émincés 15 min à couvert.",
+  "Ajouter la crème, poser le saumon dessus, couvrir 8 min.",
+  "Servir avec le riz et un trait de citron."
+ ],
+ "mm": "C’est le poisson gras de la semaine.",
+ "sp": "Passer à 120 g de riz cru pour ta part.",
+ "fav": false,
+ "note": ""
+}

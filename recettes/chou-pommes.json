@@ -1,0 +1,25 @@
+{
+ "n": "Sauté de porc, chou et pomme",
+ "c": "plat",
+ "t": 25,
+ "g": [
+  "viande",
+  "rapide"
+ ],
+ "i": [
+  "300 g filet mignon de porc",
+  "300 g chou vert",
+  "1 pommes",
+  "160 g riz",
+  "1 cs miel"
+ ],
+ "s": [
+  "Saisir le porc en lanières 5 min et réserver.",
+  "Cuire le chou émincé et la pomme en dés 10 min.",
+  "Remettre la viande avec le miel et un trait de vinaigre, servir avec le riz."
+ ],
+ "mm": "Si le chou te ballonne, remplacer par des carottes.",
+ "sp": "Belle portion de riz les jours de séance.",
+ "fav": false,
+ "note": ""
+}

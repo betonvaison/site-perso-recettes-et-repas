@@ -1,0 +1,26 @@
+{
+ "n": "Pâtes bolognaise à congeler",
+ "c": "plat",
+ "t": 35,
+ "g": [
+  "viande",
+  "batch",
+  "sport"
+ ],
+ "i": [
+  "200 g pâtes",
+  "300 g bœuf haché",
+  "400 g tomates pelées",
+  "2 carottes",
+  "1 oignon"
+ ],
+ "s": [
+  "Faire revenir oignon et carottes râpées.",
+  "Ajouter la viande, puis les tomates, 25 min.",
+  "Servir sur les pâtes."
+ ],
+ "mm": "Faire triple sauce et congeler.",
+ "sp": "Idéal la veille d’une grosse sortie.",
+ "fav": false,
+ "note": ""
+}

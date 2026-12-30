@@ -1,0 +1,27 @@
+{
+ "n": "Tartines sardines, citron et salade",
+ "c": "plat",
+ "t": 10,
+ "g": [
+  "poisson",
+  "rapide",
+  "main",
+  "sport"
+ ],
+ "i": [
+  "4 tranches pain de campagne",
+  "150 g sardines en boîte",
+  "1 citrons",
+  "1 salade verte",
+  "80 g fromage frais"
+ ],
+ "s": [
+  "Griller le pain.",
+  "Tartiner de fromage frais, ajouter les sardines écrasées au citron.",
+  "Servir avec la salade."
+ ],
+ "mm": "Le dîner des soirs sans énergie.",
+ "sp": "Quatre tartines au lieu de deux.",
+ "fav": false,
+ "note": ""
+}
