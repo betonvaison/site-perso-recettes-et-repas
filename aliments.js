@@ -1,0 +1,316 @@
+// Un aliment par ligne : noms|photo|dessin|kcal|lipides|glucides|protéines (pour 100 g)|poids d'une pièce (g)|poids d'une cuillère à soupe (g)
+// Valeurs moyennes arrondies : des estimations, pas un avis nutritionnel.
+const ALIMENTS=`œuf|oeuf|🥚|143|9.5|0.7|12.6|55|
+oignon|oignon|🧅|38|0.1|7|1.1|110|
+ail|ail|🧄|130|0.5|22|6|5|
+miel|miel|🍯|320|0|80|0.4||20
+citron|citron|🍋|30|0.3|3|1|60|
+lait|lait|🥛|46|1.6|4.8|3.3||
+lait entier|lait|🥛|65|3.6|4.8|3.2||
+riz|riz|🍚|350|0.8|78|7||
+riz à risotto/riz à sushi|riz|🍚|350|0.6|78|7||
+flocon d’avoine/flocons d’avoine|avoine|🥣|370|7|59|13||10
+flocons de millet|avoine|🥣|360|4|70|11||10
+skyr|skyr|🥣|60|0.2|4|10||20
+eau|eau|💧|0|0|0|0||
+crème|creme|🥛|190|18|4|2.7||15
+farine|farine|🌾|350|1|74|10||10
+farine d’épeautre|farine|🌾|345|2.5|66|13||10
+farine de sarrasin|farine|🌾|345|2.5|70|11||10
+farine de pois chiches|farine|🌾|360|6|54|21||10
+farine de riz|farine|🌾|355|1.3|79|6||10
+farine de châtaigne|farine|🌾|365|3.7|72|6||10
+filet de poulet/blanc de dinde/filet de dinde|poulet|🍗|108|1.5|0|23.5||
+cannelle|cannelle|🟤|250|1|55|4||7
+bœuf haché/steak de bœuf|boeuf-hache|🥩|190|12|0|20||
+steak haché|boeuf-hache|🥩|190|12|0|20|125|
+rumsteck|boeuf|🥩|130|4.5|0|22||
+paleron de bœuf|boeuf|🥩|160|8|0|21||
+paprika|paprika|🌶️|300|13|30|14||7
+fromage râpé|fromage-rape|🧀|380|30|1|27||
+épinard/pousses d’épinard|epinards|🥬|23|0.4|1.4|2.9||
+épinard surgelé|epinards|🥬|25|0.4|1.5|3||
+parmesan|parmesan|🧀|400|29|0|34||5
+pomme de terre/pomme de terre grenaille|pomme-de-terre|🥔|78|0.1|17|2|130|
+beurre|beurre|🧈|745|82|0.7|0.7||12
+levure chimique|levure|🥄|100|0|25|0|11|10
+levure boulangère|levure|🥄|320|7|40|40|7|10
+feta|feta|🧀|270|22|1|15||
+sirop d’érable|erable|🍁|265|0|66|0||20
+sirop d’agave|erable|🍯|310|0|76|0||20
+sirop de datte|erable|🍯|290|0|70|1||20
+persil|persil|🌿|40|0.8|5|3|25|
+sucre|sucre|🍚|400|0|100|0||12
+whey vanille/whey chocolat|whey|🥤|385|6|8|76||10
+ail en poudre|ail-poudre|🧄|330|0.7|65|16||9
+chocolat noir|chocolat-noir|🍫|560|40|36|9||
+chocolat blanc|chocolat-blanc|🍫|545|32|59|6||
+pépites de chocolat|chocolat-pepites|🍫|510|28|56|6||12
+extrait de vanille|vanille|🌼|280|0|13|0||12
+fromage blanc|fromage-blanc|🥣|75|3|4|7.5||20
+herbes de Provence|thym|🌿|280|7|40|9||4
+zaatar|thym|🌿|300|15|30|10||7
+thym|thym|🌿|280|7|40|9||4
+romarin|romarin|🌿|130|6|15|3|3|
+sauge|sauge|🌿|120|4|20|4|15|
+origan|thym|🌿|280|4|40|9||4
+basilic|basilic|🌿|25|0.6|1.5|3|25|
+banane|banane|🍌|90|0.3|20|1.1|120|
+pois chiches en boîte|pois-chiches|🫘|120|2.5|16|7||
+carotte|carotte|🥕|38|0.2|7.5|0.8|110|
+lait de soja|lait-vegetal|🥛|40|2|2.5|3.4||
+lait de noisette|lait-vegetal|🥛|35|1.7|4|0.5||
+oignon rouge|oignon-rouge|🧅|38|0.1|7|1.1|110|
+ciboulette|ciboulette|🌿|30|0.7|2|3|20|
+beurre de cacahuète|cacahuete-beurre|🥜|610|50|14|26||16
+pomme|pomme|🍎|54|0.2|12|0.3|150|
+coriandre|coriandre|🌿|25|0.5|1|2|25|
+cube bouillon de légumes/cube bouillon de volaille/cube bouillon de bœuf|bouillon|🧊|230|15|15|10|10|
+amande|amande|🌰|620|53|9|21||10
+amandes effilées|amande-effilee|🌰|620|53|9|21||8
+poudre d’amande|amande-poudre|🌰|620|53|9|21||8
+purée d’amande|amande-puree|🌰|630|56|8|21||16
+lait de coco|coco-lait|🥥|190|19|3|1.8||
+concentré de tomate|tomate-concentre|🍅|90|0.5|15|4.5||18
+graines de chia|chia|🌱|440|31|5|20||12
+fécule de maïs|fecule|🌽|355|0.1|88|0.3||9
+pain complet|pain-complet|🍞|240|2.5|42|9|40|
+pain de campagne|pain-campagne|🍞|255|1.3|50|8|50|
+pain de mie complet|pain-mie|🍞|255|4|43|9|35|
+pain au sarrasin|pain-campagne|🍞|240|3|42|8||
+pain suédois|pain-mie|🍞|270|5|47|8|40|
+pain à burger|burger|🍔|270|5|46|9|70|
+bagel|bagel|🥯|265|2|50|10|85|
+muffin anglais|muffin-anglais|🍞|230|2|43|9|65|
+curcuma|curcuma|🟡|330|5|55|9||8
+courgette|courgette|🥒|17|0.3|2|1.3|220|
+cacao|cacao|🍫|370|20|14|22||8
+avocat|avocat|🥑|170|16|1.5|1.8|150|
+yaourt grec|yaourt|🥣|115|9|4|5||20
+yaourt nature|yaourt|🥣|55|2.5|5|4|125|20
+champignon|champignon|🍄|25|0.3|2.5|2.8||
+tomates cerises|tomate-cerise|🍅|22|0.3|3.8|0.9||
+jambon blanc|jambon-blanc|🥓|110|3.5|0.8|19|40|
+jambon cru|jambon-cru|🥓|220|13|0.5|26|15|
+tomates pelées/pulpe de tomate|tomate-pulpe|🥫|24|0.2|3.8|1.2||
+coulis de tomate|tomate-coulis|🥫|35|0.3|6|1.5||15
+concombre|concombre|🥒|13|0.1|2|0.7|350|
+salade|salade|🥬|15|0.2|1.5|1.3|40|
+salade verte|salade|🥬|15|0.2|1.5|1.3|200|
+compote de pomme|compote|🍎|52|0.1|12|0.2||
+patate douce|patate-douce|🍠|80|0.1|18|1.6||
+brocoli|brocoli|🥦|30|0.4|2.5|2.8|350|
+saumon|saumon|🐟|200|13|0|20||
+pavé de saumon|saumon|🐟|200|13|0|20|130|
+saumon fumé|saumon-fume|🐟|180|10|0.5|22||
+tomate|tomate|🍅|19|0.2|3|0.9|120|
+ricotta|ricotta|🧀|150|11|3|9||
+menthe|menthe|🌿|45|0.8|5|3.5|20|
+feuille de menthe|menthe|🌿|45|0.8|5|3.5|0.5|
+poireau|poireau|🥬|28|0.2|4|1.5|180|
+huile de coco|coco-huile|🥥|890|99|0|0||13
+huile d’olive|huile-olive|🫒|900|100|0|0||13
+huile de sésame|huile-olive|🫙|900|100|0|0||13
+noix|noix|🌰|700|67|7|15||
+cumin|cumin|🟤|375|22|34|18||7
+fromage frais|fromage-frais|🧀|230|22|3|6||
+noix de coco râpée|coco-rape|🥥|660|64|8|7||7
+sauce soja|soja-sauce|🍶|60|0|6|8||16
+sauce teriyaki|soja-sauce|🍶|100|0|18|5||18
+nuoc-mâm|soja-sauce|🐟|40|0|4|7||16
+chapelure|chapelure|🍞|370|4|70|12||8
+semoule/semoule fine|semoule|🌾|350|1.3|70|12.5||
+orange|orange|🍊|46|0.2|9|0.9|170|
+clémentine|clementine|🍊|47|0.2|10|0.8|60|
+datte|datte|🌴|290|0.3|67|2.2|8|
+grosse datte|datte|🌴|285|0.2|66|2|20|
+framboise|framboise|🍓|45|0.5|5|1.3||
+fraise/fraise surgelée|fraise|🍓|33|0.3|6|0.7||
+fruits rouges|fruits-rouges|🍓|42|0.4|7|1||
+poivron|poivron|🫑|28|0.3|4.8|1|160|
+gingembre|gingembre|🫚|70|0.8|14|1.8||8
+gingembre moulu|gingembre|🫚|330|5|60|9||6
+graines de courge|courge-graines|🎃|570|47|10|30||10
+olives noires/olives noires de Nyons|olive-noire|🫒|290|30|2|2||
+olives vertes|olive-verte|🫒|150|15|1|1.3||
+cottage cheese|cottage|🧀|95|4.3|3|11.5||
+échalote|echalote|🧅|65|0.2|13|2|25|
+moutarde/moutarde à l’ancienne|moutarde|🟡|150|11|4|7||15
+orzo/pâtes/coquillettes/orecchiette/conchiglioni/cannelloni/feuilles de lasagne|pates|🍝|355|1.5|71|12.5||
+pâtes semi-complètes|pates|🍝|350|2|66|13||
+spaghettis/tagliatelles|spaghetti|🍝|355|1.6|71|12.5||
+nouilles/vermicelles|nouilles|🍜|355|1.8|71|12||
+nouilles de riz|nouilles|🍜|360|0.6|82|6||
+pistache|pistache|🌰|600|48|18|21||
+pâte de pistache|pistache|🌰|600|50|17|21||
+lardons/allumettes de bacon/bacon|lardons|🥓|260|22|0.7|16||
+lardons végétaux|lardons|🥓|190|10|6|17||
+roquette|roquette|🥬|25|0.6|2|2.6|20|
+mozzarella/mozzarella râpée/bille de mozzarella|mozzarella|🧀|270|20|1.5|20||
+burrata|mozzarella|🧀|280|25|2|13|125|
+haricots blancs en boîte|haricot-blanc|🫘|100|0.6|14|7||
+haricots rouges en boîte|haricot-rouge|🫘|105|0.6|15|8||
+noisette|noisette|🌰|640|60|7|15||
+poudre de noisette|noisette|🌰|640|60|7|15||
+bûche de chèvre|chevre|🧀|290|23|1|19||
+chèvre frais|chevre|🧀|200|16|2|12||
+quinoa|quinoa|🌾|360|6|58|14||
+myrtille|myrtille|🫐|55|0.4|11|0.8||
+cébette|cebette|🧅|32|0.2|5|1.8|15|
+dos de cabillaud/do de cabillaud|cabillaud|🐟|80|0.7|0|18|130|
+citron vert|citron-vert|🍋‍🟩|30|0.2|3|0.7|45|
+tomates séchées|tomate-sechee|🍅|200|12|15|6||
+pincée de muscade/pincée muscade|muscade|🟤|500|36|30|6|0.3|
+pincée de cannelle|cannelle|🟤|250|1|55|4|0.3|
+gnocchis|gnocchi|🥔|160|0.5|33|4||
+graines de lin moulue|lin|🌱|520|42|4|20||8
+poire|poire|🍐|55|0.2|12|0.4|170|
+curry doux/garam masala/ras el hanout/épices tikka/épices tex-mex|curry|🟠|330|13|40|13||7
+haricots verts|haricot-vert|🫛|30|0.2|4|2||
+noix de pécan|pecan|🌰|710|73|5|9||
+graines de sésame/graines de sésame noir|sesame|🌱|590|50|10|19||9
+thon en boîte|thon|🐟|115|1|0|26||
+sardines en boîte|sardine|🐟|210|13|0|23||
+maquereau en boîte|sardine|🐟|220|16|0|19||
+anchois|anchois|🐟|190|10|0|25|4|
+pesto/pesto rouge|pesto|🌿|450|44|6|5||16
+asperge|asperge|🌱|20|0.2|2|2.2||
+pâte brisée|pate-tarte|🥧|430|25|44|6|230|
+pâte feuilletée/pâtes feuilletée|pate-tarte|🥐|400|25|37|6|230|
+lentilles corail|lentille-corail|🫘|345|1.5|52|24||
+lentilles vertes|lentille-verte|🫘|335|1.5|49|25||
+lentilles vertes en boîte|lentille-verte|🫘|90|0.5|12|7||
+courge butternut/courge musquée|butternut|🎃|38|0.1|8|1||
+potimarron|potimarron|🎃|33|0.2|6|1.2||
+feuille de laurier|laurier|🍃|0|0|0|0|0.3|
+aubergine|aubergine|🍆|22|0.2|3|1.1|280|
+pêche|peche|🍑|42|0.2|9|0.9|140|
+abricot|abricot|🍑|46|0.2|9|0.9|45|
+mangue|mangue|🥭|65|0.3|14|0.7|280|
+abricots secs|abricot-sec|🍑|240|0.5|53|3||
+cheddar|cheddar|🧀|405|33|1|25||
+comté|comte|🧀|415|34|0|27||
+reblochon|reblochon|🧀|325|27|0|20||
+camembert|camembert|🧀|280|22|0.5|20||
+halloumi|halloumi|🧀|320|25|2|22||
+ravioles|ravioles|🥟|290|11|37|11||
+pastèque|pasteque|🍉|32|0.1|7|0.6||
+melon|melon|🍈|34|0.2|7.5|0.8|600|
+tahini|tahini|🌱|640|56|10|22||16
+houmous|houmous|🫘|300|24|12|7||
+légumes de saison|legumes|🥕|30|0.3|5|1.5||
+sauté d’agneau/gigot d’agneau|agneau|🥩|180|11|0|20||
+cerise|cerise|🍒|60|0.3|13|1.1||
+noix de cajou|cajou|🌰|590|47|28|18||
+navet|navet|🥬|25|0.1|4.5|0.9|120|
+radis|radis|🌱|14|0.1|2|0.8|200|
+vinaigre de riz/vinaigre balsamique|vinaigre|🍶|60|0|13|0.3||15
+ananas|ananas|🍍|52|0.2|11.5|0.5||
+chou-fleur|chou-fleur|🥦|25|0.3|3|2||
+chou vert|chou|🥬|28|0.2|4|1.8||
+chou rouge|chou-rouge|🥬|28|0.2|4.5|1.3||
+chou kale|kale|🥬|38|1|4|3.5||
+blette|blette|🥬|19|0.2|2|1.8||
+fenouil|fenouil|🌿|22|0.2|3|1.2|250|
+pilon de poulet|cuisse-poulet|🍗|160|9|0|19|70|
+cuisse de poulet|cuisse-poulet|🍗|175|11|0|18|160|
+kiwi|kiwi|🥝|58|0.6|11|1.1|80|
+cacahuète|cacahuete|🥜|600|49|14|26||
+confiture/confiture de framboise|confiture|🍓|250|0.1|61|0.4||20
+fleur d’oranger|fleur-oranger|🌼|5|0|1|0||15
+eau de coco|coco-lait|🥥|19|0.1|4|0.2||
+filet mignon de porc|porc|🥩|120|3.5|0|22||
+sauté de porc/porc haché|porc|🥩|165|9|0|20||
+sauté de veau|veau|🥩|125|5|0|20||
+polenta|polenta|🌽|350|1.5|75|8||
+maïs en boîte|mais|🌽|90|1.5|15|3||
+ketchup|ketchup|🍅|110|0.2|25|1.3||17
+aneth|aneth|🌿|40|1|5|3|20|
+feuille de riz|feuille-riz|⚪|340|0.5|80|4|10|
+feuille de brick|brick|📄|310|3|60|10|17|
+feuille filo|brick|📄|300|3|58|8|25|
+crevettes décortiquées|crevette|🦐|85|0.8|0.5|19||
+branche de céleri|celeri|🥬|16|0.2|2|0.8|50|
+fruit de saison|fruits|🍎|52|0.3|12|0.6|130|
+petits pois/petits pois surgelé|petit-pois|🫛|75|0.5|10|5.5||
+fève|feve|🫛|75|0.6|9|7||
+saucisse|saucisse|🌭|290|25|1|15|120|
+chipolata|saucisse|🌭|270|23|1|15|60|
+merguez|saucisse|🌭|290|25|1.5|15|60|
+betterave cuite|betterave|🟣|45|0.1|8.5|1.6|130|
+petit épeautre|epeautre|🌾|340|2.5|64|13||
+sarrasin|sarrasin|🌾|345|3|65|12||
+artichaut violet|artichaut|🌱|40|0.2|5|3|60|
+figue|figue|🟣|68|0.4|14|0.9|45|
+figues sèche|figue-seche|🟣|255|1|55|3||
+biscuit au cacao|biscuit|🍪|470|20|65|6|12|
+grenade|grenade|🔴|75|1|15|1.4|180|
+jus de citron|citron|🍋|25|0.2|3|0.4||15
+galette de maïs|tortilla|🌮|225|3|44|5.5|30|
+tortilla/galette de blé|tortilla|🌮|300|7|50|8|62|
+cranberries séchée|cranberry|🔴|325|1|80|0.2||
+rhubarbe|rhubarbe|🌱|15|0.2|1.5|0.9||
+endive|endive|🥬|16|0.1|2|1|150|
+châtaignes cuite|chataigne|🌰|165|1.5|34|2.5||
+corn flakes/pétales de sarrasin|cereales|🥣|375|1.5|82|8||
+granola|granola|🥣|450|18|60|10||
+piquillos en bocal|piquillo|🌶️|35|0.3|6|1.2||
+clou de girofle|girofle|🟤|270|13|30|6|0.1|
+raisins sec|raisin-sec|🍇|305|0.5|72|3||
+pruneau|pruneau|🟣|240|0.4|57|2.2||
+dose de safran|safran|🟠|0|0|0|0|0.1|
+tofu soyeux|tofu|⚪|55|3|2|5||
+mayonnaise|mayonnaise|🥚|700|77|1.5|1.2||15
+citron confit|citron-confit|🍋|30|0.3|4|1|60|
+filet de truite|truite|🐟|140|6.5|0|20|130|
+pak choï|pak-choi|🥬|15|0.2|1.5|1.5|150|
+sel|sel|🧂|0|0|0|0||
+poivre|poivre|⚫|0|0|0|0||`;
+// Photos libres de droits, dans ingredients/ : [auteur, licence, page]
+const PHOTOS_ING={
+"courgette": [
+"Evan-Amos",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Zucchini-Whole.jpg"
+],
+"aubergine": [
+"Horst Frank",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Aubergine.jpg"
+],
+"poivron": [
+"AntanO",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Red_bell_pepper.jpg"
+],
+"tomate": [
+"Softeis",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Tomato_je_(cropped).jpg"
+],
+"oignon": [
+"Colin",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Onion_on_White.JPG"
+],
+"semoule": [
+"HaJunkiyada",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Couscous_(Prepared).jpg"
+],
+"pois-chiches": [
+"Fumikas Sagisavas",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Chickpeas%F0%9F%AB%98.jpg"
+],
+"huile-olive": [
+"margenauer from Pixabay",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg"
+],
+"thym": [
+"Evan-Amos",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Thyme-Bundle.jpg"
+]
+};
