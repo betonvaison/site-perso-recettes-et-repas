@@ -12,8 +12,11 @@
   "1 cc cannelle"
  ],
  "s": [
-  "Couper les fruits, un fond d’eau, 20 min à couvert.",
-  "Écraser."
+  "Épluche les pommes et les poires, retire le cœur et coupe-les en morceaux de même taille.",
+  "Mets-les dans une casserole avec 5 cl d’eau et la cannelle.",
+  "Couvre et cuis 20 min à feu doux, en remuant deux ou trois fois. Ajoute un peu d’eau si ça accroche.",
+  "Quand les fruits s’écrasent facilement, écrase-les à la fourchette, ou mixe pour une compote lisse.",
+  "Laisse refroidir et garde 4 jours au frigo dans un bocal."
  ],
  "mm": "Avec un yaourt et des noix, c’est un vrai encas.",
  "sp": "À emporter en gourde.",
@@ -22,9 +25,11 @@
  "v": {
   "thermomix": {
    "s": [
-    "Mettre les fruits en morceaux, la cannelle et 5 cl d’eau dans le bol.",
-    "Cuire 15 min / 100 °C / vitesse 1.",
-    "Mixer 10 s / vitesse 5, plus longtemps pour une texture lisse."
+    "Épluche les pommes et les poires, retire le cœur et coupe-les en quartiers.",
+    "Mets-les dans le bol avec la cannelle et 5 cl d’eau.",
+    "Cuis 15 min / 100 °C / vitesse 1. Les fruits doivent s’écraser facilement.",
+    "Mixe 10 secondes / vitesse 5 pour garder des morceaux, 30 secondes pour une compote lisse.",
+    "Laisse refroidir et garde 4 jours au frigo dans un bocal."
    ]
   }
  }

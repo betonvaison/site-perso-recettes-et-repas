@@ -15,9 +15,11 @@
   "20 g cacao"
  ],
  "s": [
-  "Mixer dattes et purée d’amande.",
-  "Ajouter avoine et cacao, rouler 14 boules.",
-  "Garder une semaine au frigo."
+  "Dénoyaute les dattes. Si elles sont dures, laisse-les 10 min dans l’eau tiède et égoutte-les bien.",
+  "Mixe-les avec la purée d’amande, jusqu’à une pâte épaisse et collante.",
+  "Ajoute l’avoine et le cacao, et mixe par à-coups. Pince la pâte : elle doit tenir. Sinon, ajoute une cuillère d’eau.",
+  "Avec les mains humides, roule 14 boules de la taille d’une noix.",
+  "Laisse 20 min au frigo pour les raffermir. Elles se gardent une semaine au frais, dans une boîte."
  ],
  "mm": "À poser près du fauteuil d’allaitement.",
  "sp": "Deux boules avant la séance.",
@@ -26,9 +28,11 @@
  "v": {
   "thermomix": {
    "s": [
-    "Mixer les dattes 10 s / vitesse 7.",
-    "Ajouter purée d’amande, avoine et cacao, 20 s / vitesse 4.",
-    "Rouler 14 boules, garder une semaine au frigo."
+    "Dénoyaute les dattes avec soin : un noyau abîmerait la lame.",
+    "Mixe-les 10 secondes / vitesse 7, puis racle les bords.",
+    "Ajoute la purée d’amande, l’avoine et le cacao, 20 secondes / vitesse 4. Pince la pâte : elle doit tenir. Sinon, ajoute une cuillère d’eau et recommence.",
+    "Avec les mains humides, roule 14 boules de la taille d’une noix.",
+    "Laisse 20 min au frigo pour les raffermir. Elles se gardent une semaine au frais."
    ]
   }
  }

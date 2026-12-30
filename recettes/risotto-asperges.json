@@ -8,14 +8,18 @@
  "i": [
   "400 g asperges",
   "180 g riz à risotto",
+  "1 cube bouillon de légumes",
   "1 oignon",
   "40 g parmesan",
   "20 g beurre"
  ],
  "s": [
-  "Couper les asperges, réserver les pointes.",
-  "Nacrer riz, oignon et tiges, ajouter 60 cl de bouillon chaud louche par louche.",
-  "Ajouter les pointes 5 min avant la fin, puis beurre et parmesan."
+  "Casse le bout dur des asperges. Coupe les tiges en rondelles et garde les pointes entières.",
+  "Chauffe 60 cl d’eau avec le cube de bouillon dans une casserole et garde-la frémissante.",
+  "Fais fondre l’oignon émincé 3 min dans une sauteuse avec un filet d’huile. Ajoute le riz et les tiges, et remue 2 min : les grains deviennent brillants.",
+  "Verse une louche de bouillon et remue. Quand il est presque absorbé, ajoute la suivante, pendant 18 min environ, à feu doux.",
+  "Ajoute les pointes 5 min avant la fin. Le riz doit être tendre avec un cœur à peine ferme, et la sauce crémeuse.",
+  "Hors du feu, mélange le beurre et le parmesan, couvre 2 min et sers sans attendre."
  ],
  "mm": "Les pointes au dernier moment, le reste se fait assis.",
  "sp": "Ajouter un œuf poché ou du poulet.",
@@ -24,10 +28,12 @@
  "v": {
   "thermomix": {
    "s": [
-    "Hacher l’oignon 5 s / vitesse 5, racler, ajouter la moitié du beurre, 3 min / 100 °C / vitesse 1.",
-    "Ajouter riz et tiges d’asperges, 2 min / 100 °C / sens inverse / vitesse 1.",
-    "Ajouter 60 cl de bouillon chaud, 12 min / 100 °C / sens inverse / vitesse 1.",
-    "Ajouter les pointes, encore 5 min, puis beurre et parmesan. Reposer 2 min."
+    "Casse le bout dur des asperges. Coupe les tiges en rondelles et garde les pointes entières. Dissous le cube dans 60 cl d’eau bien chaude.",
+    "Hache l’oignon 5 secondes / vitesse 5 et racle les bords. Ajoute la moitié du beurre, 3 min / 100 °C / vitesse 1.",
+    "Ajoute le riz et les tiges, 2 min / 100 °C / sens inverse / vitesse 1. Les grains deviennent brillants.",
+    "Verse le bouillon chaud et cuis 12 min / 100 °C / sens inverse / vitesse 1.",
+    "Ajoute les pointes et cuis encore 5 min avec les mêmes réglages. Le riz doit être tendre, avec un cœur à peine ferme.",
+    "Ajoute le reste du beurre et le parmesan, mélange à la spatule, laisse reposer 2 min et sers aussitôt."
    ]
   }
  }

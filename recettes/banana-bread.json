@@ -16,9 +16,12 @@
   "1 sachets levure chimique"
  ],
  "s": [
-  "Écraser les bananes, mélanger avec œufs, beurre fondu et sucre.",
-  "Ajouter farine et levure.",
-  "45 min à 175 °C."
+  "Préchauffe le four à 175 °C et tapisse un moule à cake de papier cuisson.",
+  "Écrase les bananes à la fourchette. Plus elles sont mûres, plus le cake sera sucré et moelleux.",
+  "Mélange-les avec le beurre fondu tiède, le sucre et les œufs.",
+  "Ajoute la farine, la levure et une pincée de sel. Mélange juste assez pour qu’il n’y ait plus de farine visible.",
+  "Verse dans le moule et cuis 45 min. La lame d’un couteau doit ressortir sèche. Couvre d’alu si le dessus brunit trop.",
+  "Attends 10 min avant de démouler. Se garde 3 jours emballé et se congèle en tranches."
  ],
  "mm": "Se tranche et se congèle.",
  "sp": "Une tranche après l’effort.",
@@ -27,10 +30,12 @@
  "v": {
   "thermomix": {
    "s": [
-    "Mixer les bananes 10 s / vitesse 5.",
-    "Ajouter œufs, beurre fondu et sucre, 20 s / vitesse 4.",
-    "Ajouter farine et levure, 20 s / vitesse 4.",
-    "45 min au four à 175 °C."
+    "Préchauffe le four à 175 °C et tapisse un moule à cake de papier cuisson.",
+    "Mets les bananes en morceaux dans le bol et mixe 10 secondes / vitesse 5.",
+    "Ajoute les œufs, le beurre fondu tiède et le sucre, 20 secondes / vitesse 4.",
+    "Ajoute la farine, la levure et une pincée de sel, 20 secondes / vitesse 4. Racle et mélange les dernières traces à la spatule.",
+    "Verse dans le moule et cuis 45 min. La lame d’un couteau doit ressortir sèche. Couvre d’alu si le dessus brunit trop.",
+    "Attends 10 min avant de démouler. Se garde 3 jours emballé."
    ]
   }
  }

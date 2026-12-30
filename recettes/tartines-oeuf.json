@@ -14,8 +14,11 @@
   "2 kiwis"
  ],
  "s": [
-  "Cuire les œufs 3 à 4 min.",
-  "Beurrer le pain, servir avec le kiwi."
+  "Sors les œufs du frigo 10 min avant : ils éclateront moins.",
+  "Porte une petite casserole d’eau à ébullition. Descends les œufs avec une cuillère et cuis-les 3 à 4 min à petits bouillons.",
+  "Pendant ce temps, grille le pain, beurre-le et coupe-le en bâtonnets.",
+  "Pose les œufs dans des coquetiers, coupe le haut et ajoute une pincée de sel.",
+  "Trempe le pain dedans et mange le kiwi à la petite cuillère."
  ],
  "mm": "Un vrai petit-déj salé pour changer.",
  "sp": "Trois œufs les jours de muscu.",
@@ -24,9 +27,11 @@
  "v": {
   "grille-pain": {
    "s": [
-    "Cuire les œufs 3 à 4 min.",
-    "Pendant ce temps, passer le pain au grille-pain.",
-    "Beurrer, servir avec le kiwi."
+    "Sors les œufs du frigo 10 min avant : ils éclateront moins.",
+    "Porte une petite casserole d’eau à ébullition. Descends les œufs avec une cuillère et cuis-les 3 à 4 min à petits bouillons.",
+    "Pendant ce temps, passe le pain au grille-pain, puis beurre-le et coupe-le en bâtonnets.",
+    "Pose les œufs dans des coquetiers, coupe le haut et ajoute une pincée de sel.",
+    "Trempe le pain dedans et mange le kiwi à la petite cuillère."
    ]
   }
  }

@@ -17,9 +17,12 @@
   "1 cs curry doux"
  ],
  "s": [
-  "Faire revenir oignon et curry 2 min.",
-  "Ajouter lentilles, tomates, coco et 30 cl d’eau, 18 min.",
-  "Servir avec le riz."
+  "Rince les lentilles dans une passoire jusqu’à ce que l’eau soit claire. Émince l’oignon.",
+  "Fais revenir l’oignon 3 min à feu moyen dans une casserole avec un filet d’huile. Ajoute le curry et remue 1 min, sans laisser brûler.",
+  "Ajoute les lentilles, les tomates écrasées, 20 cl de lait de coco et 30 cl d’eau.",
+  "Porte à frémissement, puis cuis 18 min à feu doux en remuant de temps en temps : les lentilles collent au fond. C’est prêt quand elles s’écrasent toutes seules.",
+  "Pendant ce temps, cuis le riz environ 10 min dans l’eau bouillante salée.",
+  "Sale à la fin, ajoute un peu d’eau si c’est trop épais et sers avec le riz."
  ],
  "mm": "Se congèle en portions ; épices à doser à ton goût.",
  "sp": "Riz et lentilles : duo complet en protéines.",
@@ -28,10 +31,12 @@
  "v": {
   "thermomix": {
    "s": [
-    "Hacher l’oignon 5 s / vitesse 5, racler.",
-    "Ajouter un filet d’huile et le curry, 3 min / 100 °C / vitesse 1.",
-    "Ajouter lentilles, tomates, coco et 30 cl d’eau, 20 min / 100 °C / sens inverse / vitesse mijotage.",
-    "Servir avec le riz cuit à part."
+    "Rince les lentilles jusqu’à ce que l’eau soit claire.",
+    "Hache l’oignon 5 secondes / vitesse 5 et racle les bords.",
+    "Ajoute un filet d’huile et le curry, 3 min / 100 °C / vitesse 1.",
+    "Ajoute les lentilles, les tomates, 20 cl de lait de coco et 30 cl d’eau. Cuis 20 min / 100 °C / sens inverse / vitesse mijotage.",
+    "Pendant ce temps, cuis le riz environ 10 min dans l’eau bouillante salée.",
+    "Les lentilles doivent s’écraser toutes seules, sinon ajoute 3 min. Sale à la fin et sers avec le riz."
    ]
   }
  }

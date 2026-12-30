@@ -14,9 +14,11 @@
   "80 g bûche de chèvre"
  ],
  "s": [
-  "Couvrir d’eau courge, pomme de terre et oignon en morceaux, 20 min à petits bouillons.",
-  "Mixer, saler, ajouter un filet d’huile d’olive.",
-  "Griller le pain avec le chèvre 5 min au four."
+  "Épluche la courge, la pomme de terre et l’oignon, puis coupe-les en morceaux de 3 cm.",
+  "Fais-les revenir 3 min à feu moyen dans une casserole avec un filet d’huile. Couvre juste d’eau, sale, et laisse frémir 20 min. Un couteau doit entrer sans forcer.",
+  "Retire une louche de bouillon et garde-la. Mixe jusqu’à ce que ce soit bien lisse, puis remets du bouillon selon l’épaisseur voulue.",
+  "Pose le chèvre en tranches sur le pain et passe 5 min au four à 200 °C, jusqu’à ce qu’il commence à fondre.",
+  "Goûte le velouté, poivre, ajoute un filet d’huile d’olive et sers avec les tartines."
  ],
  "mm": "À boire au mug, d’une main.",
  "sp": "Ajouter 2 œufs mollets.",
@@ -25,10 +27,12 @@
  "v": {
   "thermomix": {
    "s": [
-    "Mettre courge, pomme de terre et oignon en morceaux dans le bol avec 50 cl d’eau.",
-    "Cuire 25 min / 100 °C / vitesse 1.",
-    "Mixer 1 min en montant doucement de 5 à 9, gobelet en place.",
-    "Servir avec les tartines de chèvre passées au four."
+    "Épluche la courge, la pomme de terre et l’oignon, et coupe-les en morceaux de 3 cm.",
+    "Mets-les dans le bol avec 50 cl d’eau et du sel, sans dépasser le repère maximum.",
+    "Cuis 25 min / 100 °C / vitesse 1. Un couteau doit entrer sans forcer dans la courge.",
+    "Mets le gobelet en place et mixe 1 min en montant doucement de la vitesse 5 à 9 : la soupe est brûlante. Ajoute de l’eau si c’est trop épais.",
+    "Pose le chèvre en tranches sur le pain et passe 5 min au four à 200 °C, jusqu’à ce qu’il commence à fondre.",
+    "Goûte, poivre et sers avec les tartines."
    ]
   }
  }

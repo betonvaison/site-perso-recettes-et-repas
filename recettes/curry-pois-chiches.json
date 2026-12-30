@@ -16,9 +16,12 @@
   "1 cs curry doux"
  ],
  "s": [
-  "Faire revenir oignon et curry.",
-  "Ajouter pois chiches, épinards et coco, 15 min.",
-  "Servir avec le riz."
+  "Lance le riz : environ 10 min dans l’eau bouillante salée.",
+  "Émince l’oignon et fais-le fondre 4 min à feu moyen dans une sauteuse avec un filet d’huile.",
+  "Ajoute le curry et remue 1 min.",
+  "Rince les pois chiches. Ajoute-les avec les épinards encore surgelés, 20 cl de lait de coco et du sel.",
+  "Couvre 5 min, le temps que les épinards dégèlent, puis laisse mijoter 10 min sans couvercle : la sauce épaissit.",
+  "Écrase quelques pois chiches contre le bord pour lier la sauce. Goûte et sers avec le riz."
  ],
  "mm": "Que du placard et du congélateur.",
  "sp": "Un yaourt grec à côté.",
@@ -27,9 +30,11 @@
  "v": {
   "thermomix": {
    "s": [
-    "Hacher l’oignon 5 s / vitesse 5, racler, 3 min / 100 °C / vitesse 1 avec huile et curry.",
-    "Ajouter épinards, pois chiches et coco, 15 min / 100 °C / sens inverse / vitesse mijotage.",
-    "Servir avec le riz."
+    "Lance le riz à part : environ 10 min dans l’eau bouillante salée.",
+    "Hache l’oignon 5 secondes / vitesse 5 et racle les bords. Ajoute un filet d’huile et le curry, 3 min / 100 °C / vitesse 1.",
+    "Rince les pois chiches. Ajoute-les avec les épinards surgelés, 20 cl de lait de coco et du sel.",
+    "Cuis 15 min / 100 °C / sens inverse / vitesse mijotage. Les épinards doivent être complètement dégelés et la sauce bien chaude.",
+    "Goûte, ajuste le sel et sers avec le riz."
    ]
   }
  }

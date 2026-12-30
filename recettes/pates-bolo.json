@@ -15,9 +15,12 @@
   "1 oignon"
  ],
  "s": [
-  "Faire revenir oignon et carottes râpées.",
-  "Ajouter la viande, puis les tomates, 25 min.",
-  "Servir sur les pâtes."
+  "Émince l’oignon et râpe les carottes.",
+  "Fais-les revenir 5 min à feu moyen dans une sauteuse avec un filet d’huile, jusqu’à ce qu’ils soient tendres.",
+  "Monte à feu vif, ajoute la viande et émiette-la 5 min. Elle doit être bien colorée, sans partie rose.",
+  "Ajoute les tomates écrasées, du sel, du poivre et des herbes. Couvre à moitié et laisse mijoter 25 min à feu doux.",
+  "Cuis les pâtes dans l’eau bouillante salée selon le paquet. Mélange-les à la sauce avec une cuillère d’eau de cuisson.",
+  "Pour congeler : refroidis vite la sauce seule, mets-la en boîte et garde-la 3 mois."
  ],
  "mm": "Faire triple sauce et congeler.",
  "sp": "Idéal la veille d’une grosse sortie.",
@@ -26,10 +29,12 @@
  "v": {
   "thermomix": {
    "s": [
-    "Hacher oignon et carottes 6 s / vitesse 5, racler, 5 min / 100 °C / vitesse 1 avec un filet d’huile.",
-    "Ajouter la viande émiettée, 6 min / 100 °C / sens inverse / vitesse 1.",
-    "Ajouter les tomates, 20 min / 100 °C / sens inverse / vitesse 1 : la viande doit être bien cuite.",
-    "Servir sur les pâtes."
+    "Épluche l’oignon et les carottes et coupe-les en gros morceaux. Hache-les 6 secondes / vitesse 5 et racle les bords.",
+    "Ajoute un filet d’huile, 5 min / 100 °C / vitesse 1.",
+    "Ajoute la viande en petits morceaux, 6 min / 100 °C / sens inverse / vitesse 1. Défais les paquets à la spatule.",
+    "Ajoute les tomates, du sel, du poivre et des herbes. Cuis 20 min / 100 °C / sens inverse / vitesse 1, panier posé sur le couvercle contre les éclaboussures. La viande ne doit plus être rose.",
+    "Cuis les pâtes à part dans l’eau bouillante salée, selon le paquet, puis mélange-les à la sauce.",
+    "La sauce seule se congèle 3 mois."
    ]
   }
  }

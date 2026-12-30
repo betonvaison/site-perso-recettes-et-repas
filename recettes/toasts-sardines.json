@@ -16,9 +16,11 @@
   "80 g fromage frais"
  ],
  "s": [
-  "Griller le pain.",
-  "Tartiner de fromage frais, ajouter les sardines écrasées au citron.",
-  "Servir avec la salade."
+  "Lave et essore la salade. Assaisonne-la avec un filet d’huile et un peu de citron.",
+  "Égoutte les sardines. Écrase-les à la fourchette avec une cuillère de jus de citron et du poivre. Les arêtes fondantes se mangent.",
+  "Grille le pain jusqu’à ce qu’il soit bien doré.",
+  "Tartine-le de fromage frais, puis ajoute les sardines et un peu de zeste de citron.",
+  "Mange tout de suite avec la salade, pendant que le pain est croustillant."
  ],
  "mm": "Le dîner des soirs sans énergie.",
  "sp": "Quatre tartines au lieu de deux.",
@@ -27,9 +29,11 @@
  "v": {
   "grille-pain": {
    "s": [
-    "Griller le pain au grille-pain.",
-    "Tartiner de fromage frais, ajouter les sardines écrasées au citron.",
-    "Servir avec la salade."
+    "Lave et essore la salade. Assaisonne-la avec un filet d’huile et un peu de citron.",
+    "Égoutte les sardines et écrase-les à la fourchette avec une cuillère de jus de citron et du poivre. Les arêtes fondantes se mangent.",
+    "Passe le pain au grille-pain jusqu’à ce qu’il soit bien doré.",
+    "Tartine-le de fromage frais une fois sorti de l’appareil, puis ajoute les sardines et un peu de zeste.",
+    "Mange tout de suite avec la salade, pendant que le pain est croustillant."
    ]
   }
  }
