@@ -1,0 +1,29 @@
+{
+ "n": "Jus vert pomme, épinard et citron",
+ "c": "boisson",
+ "t": 10,
+ "g": [
+  "végé",
+  "rapide",
+  "boisson"
+ ],
+ "i": [
+  "3 pommes",
+  "100 g épinards",
+  "1 citrons",
+  "10 g gingembre"
+ ],
+ "s": [
+  "Laver soigneusement et couper les fruits et les feuilles.",
+  "Passer à l’extracteur en alternant pomme et épinards.",
+  "Boire tout de suite, frais."
+ ],
+ "mm": "Une boisson en plus de l’eau, pas à la place d’un goûter.",
+ "sp": "Avec une poignée d’amandes.",
+ "fav": false,
+ "note": "",
+ "e": [
+  "extracteur"
+ ],
+ "src": "aureliaspanooo"
+}
