@@ -312,5 +312,75 @@ const PHOTOS_ING={
 "Evan-Amos",
 "CC0",
 "https://commons.wikimedia.org/wiki/File:Thyme-Bundle.jpg"
+],
+"abricot": [
+"Fir0002",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Apricot_and_cross_section.jpg"
+],
+"banane": [
+"Evan-Amos",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Banana-Single.jpg"
+],
+"cerise": [
+"Benjamint444, edited by Fir0002",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Cherry_Stella444.jpg"
+],
+"citron": [
+"Evan-Amos",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Lemon-Whole-Split.jpg"
+],
+"citron-vert": [
+"Evan-Amos",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Lime-Whole-Split.jpg"
+],
+"fraise": [
+"Rlaferla at English Wikipedia",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:PerfectStrawberry.jpg"
+],
+"framboise": [
+"User:Fir0002",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Raspberries05.jpg"
+],
+"kiwi": [
+"Luc Viatour",
+"CC BY-SA 2.5",
+"https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour_edit.jpg"
+],
+"mangue": [
+"Fir0002",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Mango_and_cross_section_edit.jpg"
+],
+"myrtille": [
+"Tiia Monto",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Blueberries_in_Austria.jpg"
+],
+"orange": [
+"Evan-Amos",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Orange-Whole-%26-Split.jpg"
+],
+"pasteque": [
+"Prathyush Thomas",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Watermelon_cross_BNC.jpg"
+],
+"pomme": [
+"Abhijit Tembhekar from Mumbai, India",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+],
+"peche": [
+"Jack Dykinga, USDA",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
 ]
 };
