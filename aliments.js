@@ -1312,5 +1312,45 @@ const PHOTOS_ING={
 "Marcus90",
 "CC BY-SA 3.0",
 "https://commons.wikimedia.org/wiki/File:Gnocchi.jpg"
+],
+"cuisse-poulet": [
+"gran",
+"CC BY 3.0",
+"https://commons.wikimedia.org/wiki/File:Raw_chicken_thighs.jpg"
+],
+"fromage-blanc": [
+"Elskeletto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Magerquark.jpg"
+],
+"olive-noire": [
+"Gphoto",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Olives_in_bowl.jpg"
+],
+"poivre": [
+"André Karwath aka Aka",
+"CC BY-SA 2.5",
+"https://commons.wikimedia.org/wiki/File:Black_pepper.jpg"
+],
+"ail-poudre": [
+"Ibu",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Knoflookpoeder.jpg"
+],
+"brick": [
+"E4024",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Yufka_(3_yaprak).jpg"
+],
+"fleur-oranger": [
+"Youssefbensaad",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Fechka_d_eau_de_fleurs_d_oranger.jpg"
+],
+"pruneau": [
+"Emőke Dénes",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Rosales_-_Dried_Prunus_domestica_d.jpg"
 ]
 };
