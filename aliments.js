@@ -512,5 +512,90 @@ const PHOTOS_ING={
 "Evan-Amos",
 "Public domain",
 "https://commons.wikimedia.org/wiki/File:CSA-Rhubarb.jpg"
+],
+"beurre": [
+"Renee Comet (National Cancer Institute)",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:NCI_butter.jpg"
+],
+"cannelle": [
+"Canelle_Cinnamomum_verum_Luc_Viatour.jpg: Luc Viatour\nderiva",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour_crop1.jpg"
+],
+"champignon": [
+"Evan-Amos",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Baby-Port-Mushrooms.jpg"
+],
+"cumin": [
+"Sanjay Acharya",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Seeds_of_Cumin.jpg"
+],
+"curcuma": [
+"Nataraja at French Wikipedia",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Curcuma.jpg"
+],
+"farine": [
+"Veganbaking.net from USA",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg"
+],
+"girofle": [
+"Jorge Barrios",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Cloves.JPG"
+],
+"haricot-rouge": [
+"Sanjay Acharya",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Kidney_beans.jpg"
+],
+"kale": [
+"Evan-Amos",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Kale-Bundle.jpg"
+],
+"lentille-corail": [
+"Tiia Monto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Red_lentils_Gogreen.jpg"
+],
+"mais": [
+"Ocdp",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Corn_001.jpg"
+],
+"muscade": [
+"auteur inconnu",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Muscade.jpg"
+],
+"oeuf": [
+"Justus Blümer from Deutschland",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Brown_chicken_eggs_(1).jpg"
+],
+"oignon-rouge": [
+"Colin",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Red_Onion_on_White.JPG"
+],
+"radis": [
+"This image or file is a work of a United States Department o",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Rabanete.jpg"
+],
+"vanille": [
+"B.navez",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Vanilla_6beans.JPG"
+],
+"yaourt": [
+"Tiia Monto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Natural_Yoghurt.jpg"
 ]
 };
