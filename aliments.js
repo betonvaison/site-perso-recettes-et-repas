@@ -1262,5 +1262,55 @@ const PHOTOS_ING={
 "Camelotrose",
 "CC BY-SA 3.0",
 "https://commons.wikimedia.org/wiki/File:Mangold.jpg"
+],
+"basilic": [
+"Paul Goyette",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Basil_leaves.jpg"
+],
+"biscuit": [
+"User:Caesura",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Digestive_biscuits.jpg"
+],
+"confiture": [
+"Rita",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Apricot_jam.jpg"
+],
+"fromage-frais": [
+"Renee Comet (photographer)",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Philly_cream_cheese.jpg"
+],
+"nouilles": [
+"Tiia Monto",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Rice_noodles.jpg"
+],
+"pain-complet": [
+"stu_spivack",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Whole_grain_bread.jpg"
+],
+"pate-tarte": [
+"Photographer: Kellen",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:14-crust_rolled.jpg"
+],
+"romarin": [
+"No machine-readable author provided. Nataraja~commonswiki as",
+"CC BY-SA 2.5",
+"https://commons.wikimedia.org/wiki/File:Romarin.jpg"
+],
+"roquette": [
+"Whut",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Eruca_sativa.jpg"
+],
+"gnocchi": [
+"Marcus90",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Gnocchi.jpg"
 ]
 };
