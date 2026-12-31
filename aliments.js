@@ -382,5 +382,135 @@ const PHOTOS_ING={
 "Jack Dykinga, USDA",
 "Public domain",
 "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg"
+],
+"ail": [
+"Dubravko Sorić SoraZG on Flickr",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Opened_garlic_bulb_with_garlic_clove.jpg"
+],
+"amande": [
+"Koyaanis Qatsi at English Wikipedia\n\nLater versions were upl",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Almonds.jpg"
+],
+"ananas": [
+"fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Sigma 15",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Pineapple_and_cross_section.jpg"
+],
+"asperge": [
+"Evan-Amos",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Asparagus-Bundle.jpg"
+],
+"avocat": [
+"Muhammad Mahdi Karim",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Avocado_with_cross_section_edit.jpg"
+],
+"brocoli": [
+"Fir0002",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Broccoli_and_cross_section_edit.jpg"
+],
+"cacahuete": [
+"Evan-Amos",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Planters-Peanuts-Pile.jpg"
+],
+"carotte": [
+"Evan-Amos",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg"
+],
+"cebette": [
+"Evan-Amos",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:CSA-Red-Spring-Onions.jpg"
+],
+"celeri": [
+"26 May 2006 (original upload date)",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Celery.jpg"
+],
+"chou-fleur": [
+"Tiia Monto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Cauliflower_2.jpg"
+],
+"coco-rape": [
+"Filo gèn'",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Coconut_on_white_background.jpg"
+],
+"concombre": [
+"fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Sigma 15",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Cucumber_and_cross_section.jpg"
+],
+"datte": [
+"Ferdous",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Dates.jpg"
+],
+"echalote": [
+"Evan-Amos",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Shallots-Whole.jpg"
+],
+"fenouil": [
+"No machine-readable author provided. Fabelfroh assumed (base",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Foeniculum_vulgare_knolle.jpeg"
+],
+"gingembre": [
+"Tiia Monto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Ginger_2.jpg"
+],
+"grenade": [
+"auteur inconnu",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Punica_granatum_2.jpg"
+],
+"navet": [
+"Tiia Monto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Turnips_pile.jpg"
+],
+"noisette": [
+"Horst Frank",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Haselnuss_Gr_99.jpg"
+],
+"noix": [
+"Kotoviski photograph by Henryk Kotowski",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Walnuts1.jpg"
+],
+"patate-douce": [
+"Llez",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG"
+],
+"pecan": [
+"Scott Bauer",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Pecans.jpg"
+],
+"poireau": [
+"Amada44",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Leek_on_white_background_-_0947.jpg"
+],
+"pomme-de-terre": [
+"Dvetter",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Ackersegen_(potato)_1.jpg"
+],
+"rhubarbe": [
+"Evan-Amos",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:CSA-Rhubarb.jpg"
 ]
 };
