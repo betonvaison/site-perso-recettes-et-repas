@@ -597,5 +597,585 @@ const PHOTOS_ING={
 "Tiia Monto",
 "CC BY-SA 4.0",
 "https://commons.wikimedia.org/wiki/File:Natural_Yoghurt.jpg"
+],
+"bagel": [
+"Evan-Amos",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Bagel-Plain-Alt.jpg"
+],
+"boeuf": [
+"Ɱ",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:StripSteak.jpg"
+],
+"cabillaud": [
+"Tiia Monto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Cod_fillet.jpg"
+],
+"crevette": [
+"Pujanak",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Nordseegarnelen_(Crangon_crangon).jpg"
+],
+"jambon-blanc": [
+"Renee Comet (Photographer)",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Ham_(4).jpg"
+],
+"ketchup": [
+"Chris Woodrich",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Heinz_Tomato_Ketchup,_Canada_(front),_2026-02-19.jpg"
+],
+"menthe": [
+"Evan-Amos",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:CSA-Chocolate-Mint.jpg"
+],
+"olive-verte": [
+"Renee Comet (Photographer)",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Green_olives.jpg"
+],
+"pain-campagne": [
+"Zantastik",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Boule_de_campagne_01.jpg"
+],
+"raisin-sec": [
+"Evan-Amos",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Sunmaid-Raisin-Pile.jpg"
+],
+"salade": [
+"Muna.R",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Lettuce.jpg"
+],
+"saumon": [
+"Tiia Monto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Baked_salmon_2.jpg"
+],
+"sel": [
+"Dubravko Sorić SoraZG on Flickr",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Salt_shaker_on_white_background.jpg"
+],
+"soja-sauce": [
+"Creative Tools",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Kikkoman_soysauce.jpg"
+],
+"tortilla": [
+"Ocdp",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Flour_Tortillas_001.jpg"
+],
+"persil": [
+"No machine-readable author provided. Ranveig assumed (based ",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Parsley.jpg"
+],
+"avoine": [
+"en:user:Hankwang",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Rolled_oats.jpg"
+],
+"butternut": [
+"Tiia Monto",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Butternut_squash.jpg"
+],
+"camembert": [
+"Guy Waterval",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Camembert_suisse1.JPG"
+],
+"chevre": [
+"Guy Waterval",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Ch%C3%A8vre_de_Grandvillard.JPG"
+],
+"comte": [
+"Guy Waterval",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Armailli_de_Gruy%C3%A8re1.JPG"
+],
+"chocolat-noir": [
+"Lionel Allorge",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Copeau_de_chocolat.jpg"
+],
+"chou-rouge": [
+"Rick Heath from Bolton, England",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Red_cabbage.jpg"
+],
+"houmous": [
+"Donovan Govan.",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Hummus.jpg"
+],
+"lait": [
+"Pingpongwill at English Wikipedia",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Milk_-_olly_claxton.jpg"
+],
+"moutarde": [
+"Nataraja",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Moutarde.jpg"
+],
+"pates": [
+"User ChiemseeMan on de.wikipedia",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Pastasorten_SedaniniRigati.JPG"
+],
+"pesto": [
+"Ɱ",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:BasilPesto.JPG"
+],
+"quinoa": [
+"auteur inconnu",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Quinoa.jpg"
+],
+"ravioles": [
+"Gyfis",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Torteliny.jpg"
+],
+"sauge": [
+"Jonathunder",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Growing_leaves_of_garden_sage_(Salvia_officinalis).jpg"
+],
+"spaghetti": [
+"Popo le Chien",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Bigoli2.jpg"
+],
+"tomate-cerise": [
+"Pluma",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Cherry_tomatoes.jpg"
+],
+"courge-graines": [
+"IvanNedialkov Paparaka",
+"CC BY 2.5",
+"https://commons.wikimedia.org/wiki/File:Pumpkin_seeds.jpg"
+],
+"abricot-sec": [
+"David Adam Kess",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:A_bunch_of_dried_apricots.JPG"
+],
+"amande-effilee": [
+"Fumikas Sagisavas",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Almond_slices.jpg"
+],
+"anchois": [
+"AlMare",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Filetti_di_Alici.jpg"
+],
+"boeuf-hache": [
+"No machine-readable author provided. Rainer Zenz assumed (ba",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Hackfleisch-1.jpg"
+],
+"burger": [
+"Gaurav Dhwaj Khadka",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Bun_Bread.jpg"
+],
+"cacahuete-beurre": [
+"Denise Krebs from Manama, Bahrain",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Peanut_Butter_(7104016311).jpg"
+],
+"cacao": [
+"blair",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Cocoa_powder.jpg"
+],
+"cereales": [
+"JIP",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Corn_flakes_in_a_bowl.jpg"
+],
+"chia": [
+"Oliwier Brzezinski",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Chia_seeds.jpg"
+],
+"chocolat-blanc": [
+"Mixy Lorenzo",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Chopped_white_chocolate_chunks.jpg"
+],
+"chocolat-pepites": [
+"Editor at Large",
+"CC BY-SA 2.5",
+"https://commons.wikimedia.org/wiki/File:Semi-sweet_chocolate_chips.jpg"
+],
+"clementine": [
+"carol",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Clementines_whole,_peeled,_half_and_sectioned.jpg"
+],
+"coco-lait": [
+"S Sepp",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Cononut_milk.JPG"
+],
+"compote": [
+"Taken",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Apple-sauce-544676.jpg"
+],
+"cottage": [
+"Stu Spivack - flickr.com",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Cottage_Cheese.jpg"
+],
+"cranberry": [
+"Tomtheman5",
+"CC BY-SA 2.5",
+"https://commons.wikimedia.org/wiki/File:Dried_cranberries.jpg"
+],
+"epeautre": [
+"Cookooree",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Grains_of_spelt.jpg"
+],
+"erable": [
+"User:Miguel Andrade",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Maple_syrup.jpg"
+],
+"feta": [
+"JJ Harrison (https://www.jjharrison.com.au/)",
+"CC BY-SA 2.5",
+"https://commons.wikimedia.org/wiki/File:Feta_Cheese.jpg"
+],
+"feve": [
+"Tuinboon_zaden_in_peul.jpg: User:Rasbak\nderivative work: Hoh",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Fava_beans_1.jpg"
+],
+"figue-seche": [
+"Wyatt Tyrone Smith",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Dried_figs.jpg"
+],
+"fromage-rape": [
+"Annie Mole",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Grated_cheese_Annie_Mole.jpg"
+],
+"halloumi": [
+"Rainer Zenz",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Halloumi-1.jpg"
+],
+"laurier": [
+"Sivaanbrook",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Bay_leaves.jpg"
+],
+"lin": [
+"Bdevel (talk · contribs)",
+"CC BY-SA 2.5",
+"https://commons.wikimedia.org/wiki/File:Flax_seeds.jpg"
+],
+"cheddar": [
+"J.P.Lon",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Somerset-Cheddar.jpg"
+],
+"agneau": [
+"Revital Salomon",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Lamb_Chops.JPG"
+],
+"betterave": [
+"Evan-Amos",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Beets-Bundle.jpg"
+],
+"coco-huile": [
+"Selinarif",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Coconut_oil.jpg"
+],
+"epinards": [
+"Nillerdk",
+"CC BY 3.0",
+"https://commons.wikimedia.org/wiki/File:Spinach_leaves.jpg"
+],
+"feuille-riz": [
+"Mini923 from the English Wikipedia.",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Rice_paper.jpg"
+],
+"figue": [
+"Veganbaking.net",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Black_Figs_-_16073120307.jpg"
+],
+"granola": [
+"LironOmri12",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Granola.jpg"
+],
+"haricot-blanc": [
+"Heather Kennedy from Atlanta, US",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:White_beans.jpg"
+],
+"lait-vegetal": [
+"Tiffany Washko",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Raw_almond_milk.jpg"
+],
+"lentille-verte": [
+"Tiia Monto",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Green_lentils.jpg"
+],
+"levure": [
+"Miansari66",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Baking_Powder.JPG"
+],
+"mayonnaise": [
+"jules",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Mayonnaise_(1).jpg"
+],
+"melon": [
+"auteur inconnu",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Melon_cantaloupe.jpg"
+],
+"miel": [
+"Scott Bauer, USDA ARS",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg"
+],
+"mozzarella": [
+"Jon Sullivan",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Mozzarella_cheese.jpg"
+],
+"muffin-anglais": [
+"User:Tanzania",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:English_muffin.jpeg"
+],
+"pain-mie": [
+"Saral Shots",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Bread_slices.jpg"
+],
+"parmesan": [
+"Dominik Hundhammer, 2004 \n\n\n\n\n\nPermission is granted to copy",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Kaasmerk_Parmigiano_reggiano_piece.jpg"
+],
+"petit-pois": [
+"Amada44",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Green_pea_pod_8866.jpg"
+],
+"pistache": [
+"Muhammad Mahdi Karim edited by Noodle snacks",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Pistachio_macro_whitebackground_NS.jpg"
+],
+"poire": [
+"Mleprince",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Pyrus_communis_%27Conference%27_from_Savoie.jpg"
+],
+"polenta": [
+"Popo le Chien",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Polenta_uncooked.jpg"
+],
+"porc": [
+"Garitzko",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Schweinekotelett.jpg"
+],
+"poulet": [
+"YoAmes",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Chicken_breasts-01.jpg"
+],
+"reblochon": [
+"Zubro",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Reblochon.jpg"
+],
+"ricotta": [
+"it:Lasagnolo9",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Ricotta_fresca.jpg"
+],
+"riz": [
+"Lucy Gull",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:White_rice.jpg"
+],
+"safran": [
+"Fumikas Sagisavas",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Dried_saffron.jpg"
+],
+"sardine": [
+"jules",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Sardines_in_a_can.jpg"
+],
+"sarrasin": [
+"Maria Emmea",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Semi_di_grano_saraceno..jpg"
+],
+"saucisse": [
+"Mariuszjbie",
+"CC BY 3.0",
+"https://commons.wikimedia.org/wiki/File:Kielbasa3.jpg"
+],
+"saumon-fume": [
+"Touzrimounir",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Smoked_salmon_1.jpg"
+],
+"skyr": [
+"IcelandicProvisions",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Icelandic_Skyr.jpg"
+],
+"sucre": [
+"EstherDje",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Brown_sugar.jpg"
+],
+"tahini": [
+"Chubbychef",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Tahini.jpg"
+],
+"thon": [
+"I would appreciate being notified if you use my work outside",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Tuna_can.jpg"
+],
+"tomate-coulis": [
+"Tabby",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Tomato_passata.jpg"
+],
+"tomate-sechee": [
+"Andrew Deacon",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Sun-dried_tomatoes.jpg"
+],
+"vinaigre": [
+"Susan Slater",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Red_wine_vinegar.jpg"
+],
+"whey": [
+"Tony Webster from Minneapolis, Minnesota, United States",
+"CC BY 2.0",
+"https://commons.wikimedia.org/wiki/File:Protein_Powder_Mix_(44547187900).jpg"
+],
+"fruits": [
+"Abhijit Tembhekar from Mumbai, India ; Evan-Amos",
+"CC BY 2.0 ; CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+],
+"fruits-rouges": [
+"Rlaferla at English Wikipedia ; Benjamint444, edited by Fir0002 ; Tiia Monto",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:PerfectStrawberry.jpg"
+],
+"amande-poudre": [
+"Yun Huang Yong",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Almond_meal_by_hand.jpg"
+],
+"aneth": [
+"Jeffery Martin",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Dill_for_sale.jpg"
+],
+"artichaut": [
+"The original Uploader was Quadell at English Wikipedia",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Artichokes.jpg"
+],
+"chataigne": [
+"Fir0002",
+"GFDL 1.2",
+"https://commons.wikimedia.org/wiki/File:Chestnuts.jpg"
+],
+"chou": [
+"Selimee",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:White_cabbage.jpg"
+],
+"citron-confit": [
+"Michal Klajban",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Preserved_lemon_in_a_clip_top_jar,_4_years_old.jpg"
+],
+"jambon-cru": [
+"No machine-readable author provided. J.P.Lon~commonswiki ass",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Jam%C3%B3n-serrano.jpg"
+],
+"legumes": [
+"Umar2z",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Assorted_Fresh_Vegetables.jpg"
+],
+"paprika": [
+"auteur inconnu",
+"CC BY-SA 1.0",
+"https://commons.wikimedia.org/wiki/File:Paprika-spice.jpg"
+],
+"piquillo": [
+"sindändùne -",
+"CC BY-SA 2.0",
+"https://commons.wikimedia.org/wiki/File:Piquillo_Peppers.jpg"
+],
+"tomate-pulpe": [
+"Unknown authorUnknown author",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Tinned_tomatoes.jpg"
+],
+"truite": [
+"Bjørn S. Dissing, Michael E. Nielsen, Bjarne K. Ersbøll, Sti",
+"CC BY 2.5",
+"https://commons.wikimedia.org/wiki/File:Journal.pone.0019032.g001_trout_filet.png"
+],
+"fecule": [
+"Achiri Bitamsimli",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Corn_flour.jpg"
+],
+"chapelure": [
+"Yvwv",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Breadcrumb.jpg"
 ]
 };
