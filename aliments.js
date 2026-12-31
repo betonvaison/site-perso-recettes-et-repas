@@ -1177,5 +1177,90 @@ const PHOTOS_ING={
 "Yvwv",
 "CC BY-SA 3.0",
 "https://commons.wikimedia.org/wiki/File:Breadcrumb.jpg"
+],
+"amande-puree": [
+"Venomarv",
+"CC BY 1.0",
+"https://commons.wikimedia.org/wiki/File:Barney_butter_Jars.jpg"
+],
+"bouillon": [
+"Rainer Z ...",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Br%C3%BChw%C3%BCrfel-1.jpg"
+],
+"cajou": [
+"Fumikas Sagisavas",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Raw_cashew.jpg"
+],
+"ciboulette": [
+"Lydia Jacobs",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Chives1.jpg"
+],
+"coriandre": [
+"Kpsudeep",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Bunches_of_coriander_leaves.jpg"
+],
+"creme": [
+"Patafisik",
+"CC BY-SA 4.0",
+"https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_d%27Isigny_2.JPG"
+],
+"curry": [
+"auteur inconnu",
+"CC BY-SA 1.0",
+"https://commons.wikimedia.org/wiki/File:Curry-spice.jpg"
+],
+"eau": [
+"Jorge Barrios",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Glass_of_Water.JPG"
+],
+"endive": [
+"No machine-readable author provided. Rasbak assumed (based o",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Witlof_en_wortel.jpg"
+],
+"haricot-vert": [
+"Spedona",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Haricots_verts01.jpg"
+],
+"lardons": [
+"Patrice78500",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Lardons.jpg"
+],
+"pak-choi": [
+"Benjwong",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Bokchoy.jpg"
+],
+"potimarron": [
+"さつまやまいもすけ",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Red_kuri_squash(Uchiki_kuri_squash).jpg"
+],
+"sesame": [
+"No machine-readable author provided. Ies assumed (based on c",
+"Public domain",
+"https://commons.wikimedia.org/wiki/File:Sesame-Seeds.jpg"
+],
+"tofu": [
+"fireworks",
+"CC0",
+"https://commons.wikimedia.org/wiki/File:Tofu_3.jpg"
+],
+"tomate-concentre": [
+"SKopp",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Tomato_paste_on_spoon.jpg"
+],
+"blette": [
+"Camelotrose",
+"CC BY-SA 3.0",
+"https://commons.wikimedia.org/wiki/File:Mangold.jpg"
 ]
 };
