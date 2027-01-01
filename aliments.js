@@ -165,7 +165,7 @@ pincée de cannelle|cannelle|🟤|250|1|55|4|0.3|
 gnocchis|gnocchi|🥔|160|0.5|33|4||
 graines de lin moulue|lin|🌱|520|42|4|20||8
 poire|poire|🍐|55|0.2|12|0.4|170|
-curry doux/garam masala/ras el hanout/épices tikka/épices tex-mex|curry|🟠|330|13|40|13||7
+curry/curry doux/garam masala/ras el hanout/épices tikka/épices tex-mex|curry|🟠|330|13|40|13||7
 haricots verts|haricot-vert|🫛|30|0.2|4|2||
 noix de pécan|pecan|🌰|710|73|5|9||
 graines de sésame/graines de sésame noir|sesame|🌱|590|50|10|19||9
@@ -265,7 +265,28 @@ citron confit|citron-confit|🍋|30|0.3|4|1|60|
 filet de truite|truite|🐟|140|6.5|0|20|130|
 pak choï|pak-choi|🥬|15|0.2|1.5|1.5|150|
 sel|sel|🧂|0|0|0|0||
-poivre|poivre|⚫|0|0|0|0||`;
+poivre|poivre|⚫|0|0|0|0||cacao sucré Nesquik|cacao|🍫|380|3|78|5||10
+cassonade|sucre|🍚|395|0|98|0||12
+sucre glace|sucre|🍚|400|0|100|0||10
+stévia|sucre|🍚|0|0|0|0||
+pâte d’amande|amande-puree|🌰|460|25|48|9||15
+arôme vanille|vanille|🌼|280|0|13|0||12
+farine de petit épeautre|farine|🌾|345|2.5|66|13||10
+courge|potimarron|🎃|33|0.2|6|1.2|1000|
+gruyère râpé|fromage-rape|🧀|380|30|1|27||
+St Môret|fromage-frais|🧀|200|17|3|8||
+oignons frits|oignon|🧅|590|44|40|6||6
+sauce tomate|tomate-coulis|🥫|50|1.5|7|1.5||15
+jus de tomate|tomate-coulis|🥫|18|0.1|3.5|0.8||15
+épices chili|curry|🟠|330|13|40|13||7
+crème de coco|coco-lait|🥥|220|22|4|2||
+pâte de curry|curry|🟠|130|7|12|3||15
+crème légère|creme|🥛|75|4|5|3.5||15
+poulet en morceaux|cuisse-poulet|🍗|150|9|0|17||
+huile neutre|huile-olive|🫒|900|100|0|0||13
+pain pita|tortilla|🫓|265|1.5|53|9|80|
+sauce barbecue coréenne|soja-sauce|🍶|170|1|38|3||18
+`;
 // Photos libres de droits, dans ingredients/ : [auteur, licence, page]
 const PHOTOS_ING={
 "courgette": [
